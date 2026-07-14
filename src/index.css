@@ -1,0 +1,54 @@
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background-color: #fafafa;
+  color: #1a1a1a;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.page-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  text-align: center;
+  padding: 2rem;
+}
+
+.page-placeholder h1 {
+  font-size: 2.25rem;
+  font-weight: 600;
+  letter-spacing: -0.025em;
+  color: #111;
+}
+
+.page-placeholder .tagline {
+  margin-top: 0.75rem;
+  font-size: 1.1rem;
+  font-weight: 400;
+  color: #555;
+}
+
+.page-placeholder .coming-soon {
+  margin-top: 2rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #999;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.page-placeholder .section-title {
+  font-size: 1.5rem;
+  font-weight: 500;
+  color: #333;
+}
